@@ -21,8 +21,11 @@ ___
 
 ``` java
 parser.getValorEtiqueta(e, "title");
+
 parser.getAtributoEtiqueta(e, "padre", "Tag");
+
 ```
+
 
 
 
