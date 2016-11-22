@@ -19,6 +19,15 @@ El constructor recibe una URL para parsear datos desde la red. O podemos pasarle
 ##### LEECTURA
 ___
 
+El proceso de lectura se simplifico más en la nueva versión, ahora llamamos al metodo getItems y este nos devolverá un array de elementos, después sacaremos el atributo o etiqueta que necesitamos.
+
+
+``` java
+foreach(Element e : parser.getItems("PADRE","Item")){
+
+}
+```
+
 ``` java
 parser.getValorEtiqueta(e, "title");
 
