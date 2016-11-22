@@ -35,6 +35,7 @@ parser.getAtributoEtiqueta(e, "padre", "Tag");
 
 ```
 
+_Nota: Se está trabajando en un método más rápido y sencillo_
 
 
 
