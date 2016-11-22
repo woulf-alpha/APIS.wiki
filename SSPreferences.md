@@ -1,4 +1,4 @@
-## SSPREFRENCES
+## SSPreferences 
 Nos permite agilizar la lectura, escritura, modificación del SharedPrefered de Android.
 
 ### Caracteristicas:
